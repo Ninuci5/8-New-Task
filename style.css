@@ -1,6 +1,6 @@
 .container {
   max-width: 1200px;
-  margin: 80px 450px 674px 450px;
+  margin: 80px auto;
   padding: 0;
   text-align: center;
   display: flex; /* use flex instead of inline */
@@ -59,3 +59,49 @@ p.subheading {
   text-align: center;
   color: #4d4f62;
 }
+
+.cards {
+  display: flex;
+  justify-content: center; /* center vertically if you give height */
+  gap: 1.5rem; /* adds space between cards */
+}
+
+.card {
+  width: 350px;
+  min-height: 250px; /* ensures enough height */
+  display: flex;
+  flex-direction: column; /* stack content vertically */
+  padding: 1.5rem;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+  margin-top: 0;
+  margin-bottom: 0;
+  font-size: 1.2rem;
+  color: #222;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.card img {
+  margin-top: 154px; /* adjust as needed to position icon */
+  align-self: flex-end; /* move icon to the right */
+  width: 40px; /* adjust size */
+  height: auto;
+}
+
+.supervisor {
+  border-top: 4px solid #00bcd4;
+} /* turquoise */
+.team-builder {
+  border-top: 4px solid #ff5252;
+} /* red */
+.calculator {
+  border-top: 4px solid #4caf50;
+} /* green */
