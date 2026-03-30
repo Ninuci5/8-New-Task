@@ -1,0 +1,61 @@
+.container {
+  max-width: 1200px;
+  margin: 80px 450px 674px 450px;
+  padding: 0;
+  text-align: center;
+  display: flex; /* use flex instead of inline */
+  flex-direction: column; /* stack heading/subheading vertically */
+  align-items: center; /* center horizontally */
+  justify-content: center; /* center vertically if you give height */
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+}
+
+h1 {
+  width: 444px;
+  height: 54px;
+  font-family: Poppins;
+  font-weight: 300;
+  font-size: 36px;
+  line-height: 100%;
+  letter-spacing: 0.25px;
+  text-align: center;
+  color: #4d4f62;
+}
+
+h2 {
+  width: 441px;
+  height: 54px;
+  top: 51px;
+  left: 2px;
+
+  font-family: Poppins;
+  font-weight: 600;
+  font-size: 36px;
+  line-height: 100%;
+  letter-spacing: 0.25px;
+  text-align: center;
+  color: #4d4f62;
+}
+
+p.subheading {
+  width: 540px;
+  height: 50px;
+  top: 118px;
+
+  opacity: 0.5;
+  font-family: Poppins;
+  font-weight: 400;
+  font-size: 15px;
+
+  line-height: 25px;
+  letter-spacing: 0.1px;
+  text-align: center;
+  color: #4d4f62;
+}
